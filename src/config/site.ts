@@ -1,0 +1,28 @@
+export const siteConfig = {
+  name: process.env.NEXT_PUBLIC_CLINIC_NAME!,
+  nameOdia: "ଡେଣ୍ଟାଲ କ୍ଲିନିକ୍ ଆଣ୍ଡ ଅର୍ଥୋଡୋଣ୍ଟିକ ସେଣ୍ଟର",
+  tagline: "Crafting Beautiful Smiles with Expert Dental Care",
+  phone: process.env.NEXT_PUBLIC_PHONE!,
+  whatsapp: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER!,
+  email: process.env.NEXT_PUBLIC_DOCTOR_EMAIL!,
+  address: process.env.NEXT_PUBLIC_ADDRESS!,
+  googleMapsUrl: process.env.NEXT_PUBLIC_GOOGLE_MAP_URL!,
+  googleMapIframe: process.env.NEXT_PUBLIC_GOOGLE_MAP_IFRAME!,
+  backendUrl: process.env.NEXT_PUBLIC_BACKEND_URL!,
+  apiSecret: process.env.NEXT_PUBLIC_API_SECRET!,
+  siteUrl: process.env.NEXT_PUBLIC_SITE_URL!,
+  hours: "Mon – Sat: 9:00 AM – 8:00 PM",
+  seo: {
+    title: "PEARL 32 Dental Clinic & Orthodontic Centre | Dental Clinic in Bhubaneswar",
+    description: "PEARL 32 Dental Clinic and Orthodontic Centre provides quality dental treatments, braces, root canal, cosmetic dentistry, teeth cleaning, and orthodontic care in Bhubaneswar.",
+    keywords: [
+      "Dental Clinic Bhubaneswar",
+      "Orthodontist Bhubaneswar",
+      "Braces Treatment",
+      "Teeth Cleaning",
+      "Root Canal",
+      "Dental Care Odisha",
+      "Best Dentist Bhubaneswar",
+    ],
+  },
+}
